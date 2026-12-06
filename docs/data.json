@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T05:41:13.628342+00:00",
+  "generated_at": "2026-12-06T15:12:00.309715+00:00",
   "system_status": {
-    "last_scan_time": "2026-12-06T05:41:13.628342+00:00",
+    "last_scan_time": "2026-12-06T15:12:00.309715+00:00",
     "coins_scanned": 50,
     "universe_size": 50,
     "active_zones": 130,
@@ -886,8 +886,8 @@
       "timeframe": "1D",
       "zone_low": 0.0722,
       "zone_high": 0.076,
-      "current_price": 0.0998,
-      "distance_pct": 31.32,
+      "current_price": 0.1152,
+      "distance_pct": 51.58,
       "score": 74.9,
       "grade": "B",
       "status": "WAITING",
@@ -967,8 +967,8 @@
       "timeframe": "3D",
       "zone_low": 0.0722,
       "zone_high": 0.076,
-      "current_price": 0.0998,
-      "distance_pct": 31.32,
+      "current_price": 0.1152,
+      "distance_pct": 51.58,
       "score": 74.6,
       "grade": "B",
       "status": "WAITING",
@@ -1084,6 +1084,48 @@
       "alert_sent": false,
       "alert_time": null,
       "creation_date": "2026-08-16T00:00:00+00:00"
+    },
+    {
+      "symbol": "ENA/USDT",
+      "timeframe": "3D",
+      "zone_low": 0.0811,
+      "zone_high": 0.0863,
+      "current_price": 0.0941,
+      "distance_pct": 9.04,
+      "score": 74.2,
+      "grade": "B",
+      "status": "WAITING",
+      "freshness": "tested_once",
+      "confluent_timeframes": [
+        "1D",
+        "4H",
+        "3D"
+      ],
+      "btc_condition": "Weak",
+      "alert_sent": false,
+      "alert_time": null,
+      "creation_date": "2026-08-14T00:00:00+00:00"
+    },
+    {
+      "symbol": "ENA/USDT",
+      "timeframe": "1D",
+      "zone_low": 0.0811,
+      "zone_high": 0.0855,
+      "current_price": 0.0941,
+      "distance_pct": 10.06,
+      "score": 74.2,
+      "grade": "B",
+      "status": "WAITING",
+      "freshness": "tested_once",
+      "confluent_timeframes": [
+        "3D",
+        "4H",
+        "1D"
+      ],
+      "btc_condition": "Weak",
+      "alert_sent": false,
+      "alert_time": null,
+      "creation_date": "2026-08-18T00:00:00+00:00"
     },
     {
       "symbol": "VET/USDT",
@@ -1700,48 +1742,6 @@
       "alert_sent": false,
       "alert_time": null,
       "creation_date": "2026-09-13T00:00:00+00:00"
-    },
-    {
-      "symbol": "ENA/USDT",
-      "timeframe": "3D",
-      "zone_low": 0.0811,
-      "zone_high": 0.0863,
-      "current_price": 0.0883,
-      "distance_pct": 2.32,
-      "score": 72.1,
-      "grade": "B",
-      "status": "WAITING",
-      "freshness": "tested_once",
-      "confluent_timeframes": [
-        "1D",
-        "4H",
-        "3D"
-      ],
-      "btc_condition": "Weak",
-      "alert_sent": false,
-      "alert_time": null,
-      "creation_date": "2026-08-14T00:00:00+00:00"
-    },
-    {
-      "symbol": "ENA/USDT",
-      "timeframe": "1D",
-      "zone_low": 0.0811,
-      "zone_high": 0.0855,
-      "current_price": 0.0883,
-      "distance_pct": 3.27,
-      "score": 72.1,
-      "grade": "B",
-      "status": "WAITING",
-      "freshness": "tested_once",
-      "confluent_timeframes": [
-        "3D",
-        "4H",
-        "1D"
-      ],
-      "btc_condition": "Weak",
-      "alert_sent": false,
-      "alert_time": null,
-      "creation_date": "2026-08-18T00:00:00+00:00"
     },
     {
       "symbol": "LINK/USDT",
