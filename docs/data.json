@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T23:58:03.391165+00:00",
+  "generated_at": "2027-01-02T05:04:29.170660+00:00",
   "system_status": {
-    "last_scan_time": "2027-01-01T23:58:03.391165+00:00",
+    "last_scan_time": "2027-01-02T05:04:29.170660+00:00",
     "coins_scanned": 50,
     "universe_size": 50,
     "active_zones": 141,
@@ -640,8 +640,8 @@
       "timeframe": "4H",
       "zone_low": 3.676,
       "zone_high": 3.795,
-      "current_price": 4.652,
-      "distance_pct": 22.58,
+      "current_price": 4.519,
+      "distance_pct": 19.08,
       "score": 77.5,
       "grade": "B",
       "status": "WAITING",
@@ -651,7 +651,7 @@
         "1D",
         "4H"
       ],
-      "btc_condition": "Neutral",
+      "btc_condition": "Weak",
       "alert_sent": false,
       "alert_time": null,
       "creation_date": "2026-12-16T16:00:00+00:00"
@@ -724,8 +724,8 @@
       "timeframe": "4H",
       "zone_low": 83.16,
       "zone_high": 85.43,
-      "current_price": 92.33,
-      "distance_pct": 8.08,
+      "current_price": 90.89,
+      "distance_pct": 6.39,
       "score": 76.5,
       "grade": "B",
       "status": "WAITING",
@@ -735,7 +735,7 @@
         "1D",
         "4H"
       ],
-      "btc_condition": "Neutral",
+      "btc_condition": "Weak",
       "alert_sent": false,
       "alert_time": null,
       "creation_date": "2026-12-16T16:00:00+00:00"
@@ -970,8 +970,8 @@
       "timeframe": "1D",
       "zone_low": 0.0722,
       "zone_high": 0.076,
-      "current_price": 0.0904,
-      "distance_pct": 18.95,
+      "current_price": 0.0877,
+      "distance_pct": 15.39,
       "score": 74.9,
       "grade": "B",
       "status": "WAITING",
@@ -980,7 +980,7 @@
         "3D",
         "1D"
       ],
-      "btc_condition": "Neutral",
+      "btc_condition": "Weak",
       "alert_sent": false,
       "alert_time": null,
       "creation_date": "2026-08-18T00:00:00+00:00"
@@ -1051,8 +1051,8 @@
       "timeframe": "3D",
       "zone_low": 0.0722,
       "zone_high": 0.076,
-      "current_price": 0.0904,
-      "distance_pct": 18.95,
+      "current_price": 0.0877,
+      "distance_pct": 15.39,
       "score": 74.6,
       "grade": "B",
       "status": "WAITING",
@@ -1061,7 +1061,7 @@
         "1D",
         "3D"
       ],
-      "btc_condition": "Neutral",
+      "btc_condition": "Weak",
       "alert_sent": false,
       "alert_time": null,
       "creation_date": "2026-08-16T00:00:00+00:00"
@@ -1174,8 +1174,8 @@
       "timeframe": "1D",
       "zone_low": 0.0811,
       "zone_high": 0.0855,
-      "current_price": 0.1239,
-      "distance_pct": 44.91,
+      "current_price": 0.1178,
+      "distance_pct": 37.78,
       "score": 74.2,
       "grade": "B",
       "status": "WAITING",
@@ -1185,7 +1185,7 @@
         "4H",
         "1D"
       ],
-      "btc_condition": "Neutral",
+      "btc_condition": "Weak",
       "alert_sent": false,
       "alert_time": null,
       "creation_date": "2026-08-18T00:00:00+00:00"
@@ -2618,8 +2618,8 @@
       "timeframe": "3D",
       "zone_low": 0.0811,
       "zone_high": 0.0863,
-      "current_price": 0.1239,
-      "distance_pct": 43.57,
+      "current_price": 0.1178,
+      "distance_pct": 36.5,
       "score": 70.8,
       "grade": "B",
       "status": "WAITING",
@@ -2629,7 +2629,7 @@
         "4H",
         "3D"
       ],
-      "btc_condition": "Neutral",
+      "btc_condition": "Weak",
       "alert_sent": false,
       "alert_time": null,
       "creation_date": "2026-08-14T00:00:00+00:00"
@@ -2743,8 +2743,8 @@
       "timeframe": "4H",
       "zone_low": 3.955,
       "zone_high": 4.031,
-      "current_price": 4.652,
-      "distance_pct": 15.41,
+      "current_price": 4.519,
+      "distance_pct": 12.11,
       "score": 70.7,
       "grade": "B",
       "status": "WAITING",
@@ -2753,7 +2753,7 @@
         "1D",
         "4H"
       ],
-      "btc_condition": "Neutral",
+      "btc_condition": "Weak",
       "alert_sent": false,
       "alert_time": null,
       "creation_date": "2026-12-18T08:00:00+00:00"
